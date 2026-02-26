@@ -1,8 +1,13 @@
+// função do React Redux que é usada para disparar uma ACTION.
+// Associada a uma constante que altera um estado.
 import { useDispatch } from 'react-redux'
 
+// Importa o objeto Type script de App.ts que possue os dados
+// do estado. O Payload do estado.
 import { Game } from '../../App'
 import * as S from './styles'
 
+// Importa a action do reducer do carrinho
 import { adicionarItem } from '../../store/reducers/carrinho'
 
 type Props = {
