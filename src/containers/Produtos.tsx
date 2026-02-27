@@ -1,4 +1,4 @@
-import { Game } from '../App'
+import { Game } from '../App' //???
 
 // importa o componente Produto que tem o seu conteudo
 // modificado dependo dos valores dos dados de Game
